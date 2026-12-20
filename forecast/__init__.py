@@ -1,4 +1,4 @@
-"""The text of the weather card."""
+"""The text of the bla bla blaweather card."""
 
 RAINY = 30
 
